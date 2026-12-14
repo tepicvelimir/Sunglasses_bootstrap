@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+html{
+    font-size: 16px;
+}
+
+img{
+    max-width: 100%;
+}
+
+body{
+    font-family: "Urbanist" , serif;
+    color: black;
+}
+
+h1, h2, h3, h4, h5, h5,
+.h1, .h2, .h3, .h4, .h5, .h6{
+    font-weight: 700;
+}
+
+.bg-black{
+    background-color: black;
+}
+
+.section-title{
+    font-size: 45px;
+    line-height: 50px;
+}
+
+.fs-18{
+    font-size: 18px;
+    line-height: 30px;
+}
+
+/*Header*/
+
+header .navbar-brand{
+    max-width: 180px;
+}
+
+header .navbar-toggler span{
+    width: 30px;
+    height: 3px;
+    margin-bottom: 5px;
+    background-color: black;
+    display: block;
+}
+
+header .navbar-toggler{
+    border: 1px solid black;
+    box-shadow: none !important;
+}
+
+header .navbar-nav .nav-link{
+    border-bottom: 1px solid black;
+    color: black;
+    font-size: 14px;
+    line-height: 16.8px;
+    letter-spacing: 9%;
+}
+
+header .navbar-nav .nav-link.active,
+header .navbar-nav .nav-link:hover{
+    background: black;
+    color: white;
+    border-bottom: 1px solid white;
+}
+
+.hero .row{
+    /*min-height: calc(100vh - 56px);*/
+}
+
+.hero{
+    background-position: right top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 241px 0;
+}
+
+.hero .hero-title{
+    font-size: 60px;
+    line-height: 65px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.services .service-item{
+    padding: 45px 30px;
+}
+
+.services .service-item .service-item-icon{
+    width: 68px;
+    height: 68px;
+    font-size: 35px;
+}
+
+.services .service-item .service-item-title{
+    font-size: 30px;
+    line-height: 1;
+}
+
+.achivements .achivement-item .achivements-item-number{
+    font-size: 50px;
+    line-height: 55px;
+    font-weight: 700;
+}
+
+.achivements{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.product .product-item .product-item-image img{
+    display: block;
+    width: 100%;
+}
+
+.product .product-item .product-title{
+    font-size: 18px;
+    line-height: 20px;
+}
+
+.product .product-item .product-item-image p{
+    display: none;
+}
+.product .product-item:hover .product-item-image p{
+    display: block;
+}
+
+.contact{
+    padding-top: 96px !important;
+}
+
+.contact .contact-form .form-control{
+    border-radius: 0;
+    border: 1px solid rgb(217,217,217);
+    line-height: 55px;
+}
+
+.contact .contact-data .contact-data-icon{
+    font-size: 20px;
+}
+.contact .contact-data .contact-data-text{
+color:black;
+text-decoration: none;
+}
+
+footer .social .social-icon{
+    text-decoration: none;
+    font-size: 30px;
+    margin: 0 5px;
+    transition: 0.5s linear;
+}
+footer .social .social-icon:hover{
+ transform: rotate(360deg);
+}
